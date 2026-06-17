@@ -1,0 +1,5 @@
+# Variables de entorno con datos sensibles (la plantilla .env.example sí se versiona)
+.env
+
+# Datos persistentes de los volúmenes si se usan bind mounts
+data/
